@@ -17,10 +17,11 @@ Project Objective: Analyze 10,000 policy applications across distribution channe
 
 
 Page 1: Executive KYC & SLA Overview
-
+![](Insurance_KYC_Analytics/page1_executive_overview.png)
 
 
 Page 2: Turnaround Time (TAT), Rework & Escalation Queue
+![](Insurance_KYC_Analytics/page2_tat_escalation_queue.png)
 
 
 💡 Key Insights & Business Recommendations
