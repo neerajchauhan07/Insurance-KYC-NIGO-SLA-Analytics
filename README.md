@@ -64,4 +64,5 @@ Page 2: Turnaround Time (TAT), Rework & Escalation Queue
 
 Neeraj Chauhan
 Aspiring Data Analyst | Skilled in SQL, Python, Power BI & Excel
+
 🔗 [LinkedIn](https://www.linkedin.com/in/neerajchauhan07/) | 📧 neerajc1211@gmail.com
