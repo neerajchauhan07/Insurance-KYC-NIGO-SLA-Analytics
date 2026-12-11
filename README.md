@@ -32,16 +32,26 @@ Page 2: Turnaround Time (TAT), Rework & Escalation Queue
 
 
 💡 Key Insights & Business Recommendations
+1.	Automated Intake Validation Can Cut ~30% of Manual QC Rework
 
-1. Automated Intake Validation Can Cut ~30% of Manual QC Rework
-	• Finding: Regex checks revealed that Invalid_PAN_Format (14%) and Invalid_IFSC_Code (16%) make up nearly one-third of all NIGO rejections.
-	• Action: Implement front-end regex validation and NSDL/penny-drop API checks at point-of-sale before applications reach back-office QC queues.
+	•	Finding: Regex checks revealed that Invalid_PAN_Format (14%) and Invalid_IFSC_Code (16%) make up nearly one-third of all NIGO rejections.
+
+	•	Action: Implement front-end regex validation and NSDL/penny-drop API checks at point-of-sale before applications reach back-office QC queues.
+
 2. Agency & Broker Channels Drive Majority of SLA Breaches
-	• Finding: Agency (24% NIGO) and Broker (22% NIGO) channels show ~3x higher rejection rates than Direct Online (8% NIGO), increasing average turnaround time from 24 hours (IGO) to 108 hours (NIGO).
-	• Action: Roll out mandatory digital KYC pre-checklists for field agents and prioritize high-value policies (>₹50,000) stuck >72 hours.
+
+	•	Finding: Agency (24% NIGO) and Broker (22% NIGO) channels show ~3x higher rejection rates than Direct Online (8% NIGO), increasing average turnaround time 			from 24 hours (IGO) to 108 hours (NIGO).
+
+	•	Action: Roll out mandatory digital KYC pre-checklists for field agents and prioritize high-value policies (>₹50,000) stuck >72 hours.
+
 3. Rework Loops Severely Impact SLA Adherence
-	• Finding: Policies requiring 2 or more rework cycles average >120 hours TAT with near-zero SLA compliance.
-	• Action: Consolidate all deficiency remarks into a single customer communication rather than piecemeal rejections.
+   
+	•	Finding: Policies requiring 2 or more rework cycles average >120 hours TAT with near-zero SLA compliance.
+
+	•	Action: Consolidate all deficiency remarks into a single customer communication rather than piecemeal rejections.
+
+
+
 
 📂 Repository Structure
 
